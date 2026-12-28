@@ -15,7 +15,6 @@
 
 !if $(OS) == WNT
 DLLLIB = $(DLLLIB) wgserver.lib galgsbl.lib
-PRODLL =
 DEFILE = 
 PARSEOPTS = $(PARSEOPTS) -I. -DIS30
 !endif
